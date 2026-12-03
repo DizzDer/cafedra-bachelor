@@ -1,0 +1,2608 @@
+/* GPA module for the familiar АРМ Кафедра 4.1 PRO workspace. */
+.gpa-module {
+  --gpa-green: #147769;
+  --gpa-ink: #244b59;
+  --gpa-muted: #7a8f99;
+  --gpa-line: #dfe9ec;
+  --gpa-surface: #f6f9fa;
+}
+.gpa-module button,
+.gpa-dialog button {
+  font:
+    600 0.8125rem/1.45 'Segoe UI',
+    Arial,
+    sans-serif;
+}
+.gpa-module button:focus-visible,
+.gpa-dialog button:focus-visible,
+.gpa-module a:focus-visible {
+  outline: 3px solid #b89e6a;
+  outline-offset: 3px;
+}
+.gpa-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  background: white;
+  border: 1px solid #dce7eb;
+  border-radius: 12px;
+  padding: 25px 27px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 13px #244b5903;
+}
+.gpa-intro .eyebrow {
+  font-size: 0.625rem;
+  letter-spacing: 1.6px;
+  color: #829791;
+  margin-bottom: 10px;
+}
+.gpa-intro h2 {
+  font-size: 1.55rem;
+  color: #264e59;
+  letter-spacing: -0.55px;
+  margin: 0 0 9px;
+}
+.gpa-intro p:not(.eyebrow) {
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: #778e98;
+  margin: 0;
+  max-width: 630px;
+}
+.gpa-intro-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 11px;
+  flex: none;
+}
+.gpa-threshold {
+  font-size: 0.6875rem;
+  padding: 7px 11px;
+  border: 1px solid #d8e7de;
+  border-radius: 7px;
+  background: #f1f7f3;
+  color: #6a8f7a;
+  white-space: nowrap;
+}
+.gpa-threshold b {
+  font-size: 0.875rem;
+  margin-left: 7px;
+  color: #33745e;
+}
+.gpa-download {
+  font-size: 0.75rem;
+  text-decoration: none;
+  display: inline-block;
+  padding: 9px 13px;
+  border-radius: 7px;
+  background: #edf3f5;
+  color: #4b7482;
+  border: 1px solid #d9e6eb;
+}
+.gpa-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.gpa-metric {
+  background: white;
+  border: 1px solid #dfe8ec;
+  border-radius: 10px;
+  padding: 20px 21px;
+  position: relative;
+  min-width: 0;
+}
+.gpa-metric:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 21px;
+  width: 28px;
+  height: 3px;
+  background: #8ab6a3;
+  border-radius: 0 0 3px 3px;
+}
+.gpa-metric > span {
+  font-size: 0.8125rem;
+  color: #7c939d;
+  display: block;
+  line-height: 1.6;
+}
+.gpa-metric strong {
+  font-size: 1.9rem;
+  color: #2c5962;
+  display: block;
+  letter-spacing: -0.7px;
+  margin: 8px 0 5px;
+  line-height: 1.2;
+  font-weight: 650;
+}
+.gpa-metric small {
+  font-size: 0.6875rem;
+  color: #8a9da5;
+  line-height: 1.65;
+  display: block;
+}
+.gpa-policy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border: 1px solid #e3e5d8;
+  background: #fafaf3;
+  border-radius: 9px;
+  padding: 16px 19px;
+  margin: 0 0 24px;
+  font-size: 0.8125rem;
+  color: #8a8b72;
+  line-height: 1.8;
+}
+.gpa-note-symbol {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  line-height: 1;
+  border: 1px solid #c8c9aa;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-family: Georgia, serif;
+  color: #a4a07f;
+  margin-top: 2px;
+}
+.gpa-policy-note p {
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0;
+  color: inherit;
+}
+.gpa-policy-note strong {
+  font-weight: 650;
+  color: #7e8167;
+}
+.gpa-policy-note a {
+  color: #648878;
+  text-underline-offset: 3px;
+}
+.gpa-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+.gpa-roster.card {
+  position: sticky;
+  top: 20px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: #335865;
+  border-radius: 11px;
+  border: 1px solid #dce7eb;
+  overflow: hidden;
+  width: auto;
+  display: block;
+}
+.gpa-roster-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 20px 17px;
+  border-bottom: 1px solid #e5ecef;
+}
+.gpa-roster-head h3 {
+  font-size: 1rem;
+  margin: 0;
+  color: #325c69;
+}
+.gpa-roster-head button {
+  padding: 0;
+  background: none;
+  font-size: 0.6875rem;
+  color: #619184;
+  box-shadow: none;
+}
+.gpa-roster-tools {
+  padding: 19px 17px 0;
+}
+.gpa-search-label {
+  font-size: 0.6875rem;
+  color: #8a9ba4;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+.gpa-search-label input {
+  font-size: 0.8125rem;
+  background: #f8fafb;
+  border-color: #dae5e9;
+  padding: 10px 12px;
+  min-height: 41px;
+  margin-top: 6px;
+  border-radius: 7px;
+}
+.gpa-filter-chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.gpa-filter-chips button {
+  font-size: 0.625rem;
+  padding: 6px 9px;
+  background: #f7f9fa;
+  border: 1px solid #e2e9ed;
+  border-radius: 6px;
+  color: #8b9da6;
+  font-weight: 500;
+}
+.gpa-filter-chips button.active {
+  background: #eaf5ee;
+  border-color: #c9e2d4;
+  color: #4c896a;
+  font-weight: 650;
+}
+.gpa-small-filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.gpa-small-filters label {
+  font-size: 0.625rem;
+  color: #8f9fa7;
+  font-weight: 500;
+  margin: 0;
+}
+.gpa-small-filters select {
+  font-size: 0.6875rem;
+  padding: 8px 25px 8px 10px;
+  margin-top: 5px;
+  border-color: #dce6eb;
+  background-color: #fff;
+  min-height: 37px;
+}
+.gpa-roster-count {
+  padding: 17px 18px 12px;
+  font-size: 0.625rem;
+  color: #96a5ad;
+}
+.gpa-students {
+  padding: 0 9px 12px;
+  max-height: 680px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #c9dad2 transparent;
+}
+.gpa-student {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  background: white;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 13px 10px;
+  margin-bottom: 5px;
+  font-weight: 400;
+  box-shadow: none;
+  min-width: 0;
+}
+.gpa-student:hover {
+  background: #f6faf7;
+  border-color: #e1ece5;
+  box-shadow: none;
+}
+.gpa-student.selected {
+  background: #eef7f1;
+  border-color: #cde3d5;
+  box-shadow: inset 2px 0 #77a68d;
+}
+.gpa-student-avatar {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #e2e9e4;
+  background: #f0f5f0;
+  color: #86a28b;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.625rem;
+  font-weight: 600;
+  flex: none;
+}
+.gpa-student.selected .gpa-student-avatar {
+  background: #dfeee2;
+  border-color: #d4e7d9;
+  color: #669674;
+}
+.gpa-student-main {
+  min-width: 0;
+  flex: 1;
+  display: block;
+}
+.gpa-student-main > strong {
+  font-size: 0.75rem;
+  font-weight: 650;
+  display: block;
+  color: #3d6570;
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.gpa-student-main > small {
+  font-size: 0.5625rem;
+  color: #93a4ac;
+  font-weight: 400;
+  display: block;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.gpa-student-state {
+  display: block;
+  font-size: 0.5rem;
+  color: #91a394;
+  line-height: 1.5;
+  margin-top: 5px;
+}
+.gpa-student-score {
+  font-size: 0.875rem;
+  font-weight: 650;
+  color: #4d8b6f;
+  flex: none;
+  line-height: 1.2;
+  text-align: right;
+  min-width: 37px;
+}
+.gpa-student-score small {
+  display: block;
+  font-size: 0.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #9ab0a3;
+  margin-top: 4px;
+  letter-spacing: 0.5px;
+}
+.gpa-student-score.gpa-below {
+  color: #af826d;
+}
+.gpa-student-score.gpa-pending {
+  color: #91a5ad;
+}
+.gpa-empty {
+  padding: 27px 18px;
+  text-align: center;
+  color: #8b9ca5;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+}
+.gpa-empty h3 {
+  font-size: 0.9375rem;
+  color: #69838d;
+  margin: 0 0 9px;
+}
+.gpa-empty p {
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  margin: 0;
+}
+.gpa-empty button {
+  font-size: 0.75rem;
+  margin-top: 18px;
+}
+.gpa-student-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 3px 0 21px;
+}
+.gpa-student-heading .eyebrow {
+  font-size: 0.5625rem;
+  letter-spacing: 1.5px;
+  color: #8ca19d;
+  margin: 0 0 9px;
+}
+.gpa-student-heading h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  color: #315c67;
+  letter-spacing: -0.45px;
+  margin: 0 0 9px;
+  overflow-wrap: anywhere;
+}
+.gpa-student-heading p:not(.eyebrow) {
+  font-size: 0.75rem;
+  color: #8498a1;
+  margin: 0;
+  line-height: 1.7;
+}
+.gpa-revision {
+  font-size: 0.625rem;
+  padding: 7px 9px;
+  border: 1px solid #dce7eb;
+  border-radius: 6px;
+  background: #f8fafb;
+  color: #8c9fa7;
+  white-space: nowrap;
+}
+.gpa-revision b {
+  color: #5f8691;
+  margin-left: 5px;
+  font-weight: 600;
+}
+.gpa-editor {
+  min-width: 0;
+}
+.gpa-detail-card {
+  background: white;
+  border: 1px solid #dfe8ec;
+  border-radius: 11px;
+  padding: 23px;
+  margin: 0 0 20px;
+  min-width: 0;
+  overflow: hidden;
+}
+.gpa-live-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(110deg, #f2f8f3, #f8faf7);
+  border: 1px solid #e0ebe2;
+  border-radius: 9px;
+  padding: 22px 23px;
+  margin-bottom: 17px;
+}
+.gpa-live-total > div:first-child {
+  min-width: 0;
+}
+.gpa-live-total > div > span {
+  display: block;
+  font-size: 0.6875rem;
+  line-height: 1.65;
+  color: #87a08b;
+}
+.gpa-live-total strong {
+  display: block;
+  font-size: 2.3rem;
+  letter-spacing: -1.3px;
+  line-height: 1.2;
+  color: #448668;
+  margin: 7px 0 7px;
+  font-weight: 650;
+}
+.gpa-live-total small {
+  display: block;
+  font-size: 0.625rem;
+  color: #98ac9a;
+  line-height: 1.65;
+}
+.gpa-live-band {
+  max-width: 215px;
+  text-align: right;
+}
+.gpa-live-band p {
+  font-size: 0.625rem;
+  color: #9aa992;
+  line-height: 1.7;
+  margin: 9px 0 0;
+}
+.gpa-badge {
+  display: inline-flex;
+  font-size: 0.625rem;
+  font-weight: 600;
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: #edf6ef;
+  border: 1px solid #d7e8dc;
+  color: #5b9372;
+  line-height: 1.6;
+}
+.gpa-badge.gpa-below {
+  border-color: #eedecf;
+  background: #fcf5ef;
+  color: #ac8c66;
+}
+.gpa-badge.gpa-pending {
+  background: #f3f6f8;
+  border-color: #e0e7ec;
+  color: #8fa1ad;
+}
+.gpa-badge.gpa-review {
+  background: #f0f7f3;
+  border-color: #dfe9e3;
+  color: #82a18a;
+}
+.gpa-year-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+.gpa-year-card {
+  padding: 16px 14px 13px;
+  border: 1px solid #e1e9ed;
+  border-radius: 8px;
+  min-width: 0;
+}
+.gpa-year-card > span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: block;
+  color: #78919b;
+}
+.gpa-year-card > span > small {
+  font-size: 0.5625rem;
+  display: block;
+  color: #a0afb5;
+  font-weight: 400;
+  margin-top: 3px;
+}
+.gpa-year-card > strong {
+  display: block;
+  font-size: 1.35rem;
+  color: #5c8990;
+  letter-spacing: -0.5px;
+  font-weight: 650;
+  margin: 10px 0 4px;
+  line-height: 1.2;
+}
+.gpa-year-card > small {
+  font-size: 0.5625rem;
+  color: #a0afb3;
+  line-height: 1.7;
+  display: block;
+}
+.gpa-semester-pair {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  border-top: 1px solid #edf1f3;
+  padding-top: 10px;
+  margin-top: 11px;
+  flex-wrap: wrap;
+}
+.gpa-semester-pair span {
+  font-size: 0.5625rem;
+  color: #87a1ab;
+}
+.gpa-semester-pair b {
+  font-size: 0.5rem;
+  font-weight: 400;
+  color: #a1b1b8;
+}
+.gpa-record-meta {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 19px;
+}
+.gpa-record-meta > label {
+  flex: 1;
+  margin: 0;
+  font-size: 0.6875rem;
+  max-width: 300px;
+  color: #8299a3;
+  font-weight: 500;
+}
+.gpa-record-meta input {
+  font-size: 0.8125rem;
+  padding: 10px 12px;
+  border-color: #dce6eb;
+  margin-top: 7px;
+}
+.gpa-saved-reference {
+  margin-left: auto;
+  text-align: right;
+}
+.gpa-saved-reference > span {
+  display: block;
+  font-size: 0.5625rem;
+  color: #a3b3b9;
+}
+.gpa-saved-reference > strong {
+  display: block;
+  font-size: 0.8125rem;
+  color: #8ba2a7;
+  margin: 4px 0;
+  font-weight: 500;
+}
+.gpa-saved-reference > small {
+  display: block;
+  font-size: 0.5625rem;
+  color: #afbab9;
+  line-height: 1.65;
+}
+.gpa-grades-card {
+  padding: 0;
+  overflow: hidden;
+}
+.gpa-grades-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 22px 23px 17px;
+}
+.gpa-grades-title h3 {
+  font-size: 0.9375rem;
+  color: #4c7381;
+  margin: 0 0 7px;
+}
+.gpa-grades-title p {
+  font-size: 0.6875rem;
+  color: #99a9b0;
+  margin: 0;
+  line-height: 1.75;
+  max-width: 500px;
+}
+.gpa-grades-title > button {
+  font-size: 0.6875rem;
+  padding: 9px 12px;
+  white-space: nowrap;
+}
+.gpa-grade-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 0 23px 16px;
+  flex-wrap: wrap;
+}
+.gpa-year-tabs {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.gpa-year-tabs button {
+  font-size: 0.625rem;
+  background: #f7f9fa;
+  border: 1px solid transparent;
+  color: #9aabb4;
+  padding: 6px 9px;
+  font-weight: 500;
+  border-radius: 5px;
+}
+.gpa-year-tabs button.active {
+  background: #edf5f1;
+  border-color: #dce9e0;
+  color: #76a18a;
+  font-weight: 600;
+}
+.gpa-grade-toolbar > small {
+  font-size: 0.5625rem;
+  color: #a5b3b9;
+}
+.gpa-grade-table-wrap {
+  overflow: auto;
+  border-top: 1px solid #e3ebef;
+  border-bottom: 1px solid #e5ecef;
+  max-height: 560px;
+  scrollbar-width: thin;
+  scrollbar-color: #c5d6ce transparent;
+}
+.gpa-grade-table {
+  width: 100%;
+  min-width: 855px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+.gpa-grade-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f5f8fa;
+  text-align: left;
+  font-size: 0.5625rem;
+  line-height: 1.6;
+  font-weight: 600;
+  text-transform: none;
+  color: #91a6b1;
+  letter-spacing: 0.2px;
+  border-bottom: 1px solid #e1eaee;
+  padding: 12px 10px;
+  white-space: nowrap;
+}
+.gpa-grade-table td {
+  padding: 11px 8px;
+  border-bottom: 1px solid #edf1f3;
+  vertical-align: middle;
+  background: white;
+  font-weight: 400;
+}
+.gpa-grade-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.gpa-grade-table th:first-child {
+  width: 35px;
+}
+.gpa-grade-table th:nth-child(2) {
+  width: 220px;
+}
+.gpa-grade-table th:nth-child(3) {
+  width: 98px;
+}
+.gpa-grade-table th:nth-child(4) {
+  width: 85px;
+}
+.gpa-grade-table th:nth-child(5) {
+  width: 100px;
+}
+.gpa-grade-table th:nth-child(6) {
+  width: 85px;
+}
+.gpa-grade-table th:nth-child(7) {
+  width: 150px;
+}
+.gpa-grade-table th:last-child {
+  width: 40px;
+}
+.gpa-grade-table input,
+.gpa-grade-table select {
+  font-size: 0.75rem;
+  color: #64838f;
+  border: 1px solid #dfe8ec;
+  border-radius: 6px;
+  padding: 9px;
+  margin: 0;
+  width: 100%;
+  line-height: 1.5;
+  min-height: 36px;
+  background-color: #fff;
+}
+.gpa-grade-table input:hover,
+.gpa-grade-table select:hover {
+  border-color: #bdd5ca;
+}
+.gpa-grade-table input::placeholder {
+  color: #bac6ca;
+  font-size: 0.6875rem;
+}
+.gpa-grade-table select {
+  padding-right: 25px;
+}
+.gpa-grade-table .gpa-number {
+  font-size: 0.625rem;
+  color: #bac7ca;
+  text-align: center;
+  font-weight: 400;
+}
+.gpa-auto-letter {
+  display: block;
+  font-size: 0.875rem;
+  color: #7a9b8a;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.gpa-auto-points {
+  display: block;
+  font-size: 0.5625rem;
+  color: #a5b6b9;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+.gpa-remove {
+  font-size: 1.15rem !important;
+  background: transparent !important;
+  padding: 5px 7px !important;
+  color: #b6b4ac !important;
+  margin: 0 !important;
+  font-weight: 400 !important;
+  box-shadow: none !important;
+}
+.gpa-remove:hover {
+  color: #ac7569 !important;
+  background: #fcf3f0 !important;
+}
+.gpa-check-label {
+  display: flex;
+  gap: 7px;
+  align-items: flex-start;
+  font-size: 0.5625rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #a99a7e;
+  margin: 0;
+}
+#gpa-root .gpa-check-label input[type='checkbox'] {
+  width: 13px;
+  height: 13px;
+  flex: none;
+  min-height: 0;
+  padding: 0;
+  margin-top: 2px;
+}
+.gpa-manual-grade {
+  font-size: 0.5625rem;
+  color: #adbdbe;
+}
+.gpa-imported-note {
+  font-size: 0.5rem;
+  color: #b29c76;
+  margin-top: 7px;
+  display: block;
+  line-height: 1.6;
+}
+.gpa-grade-foot {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 15px 18px;
+}
+.gpa-grade-foot button {
+  font-size: 0.6875rem;
+  padding: 3px 5px;
+  font-weight: 500;
+}
+.gpa-exams-callout {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e5edf0;
+  background: #f8fbfa;
+  padding: 18px 23px;
+}
+.gpa-exams-callout strong {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #82a093;
+  display: block;
+  margin-bottom: 7px;
+}
+.gpa-exams-callout p {
+  font-size: 0.625rem;
+  color: #9aafa8;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 530px;
+}
+.gpa-exams-callout button {
+  font-size: 0.6875rem;
+  padding: 9px 12px;
+  white-space: nowrap;
+}
+.gpa-review-card {
+  padding: 0;
+}
+.gpa-review-card > .gpa-grades-title {
+  align-items: flex-start;
+}
+.gpa-review-card .gpa-grades-title > .gpa-badge {
+  max-width: 190px;
+  text-align: center;
+  justify-content: center;
+  flex: none;
+}
+.gpa-review-fields {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 18px;
+  padding: 2px 23px 18px;
+  align-items: start;
+}
+.gpa-review-fields label {
+  font-size: 0.6875rem;
+  color: #8ea3ac;
+  font-weight: 500;
+  margin: 0;
+}
+.gpa-review-fields select,
+.gpa-review-fields textarea {
+  font-size: 0.8125rem;
+  color: #688691;
+  padding: 10px 12px;
+  border-color: #dce7eb;
+  margin-top: 8px;
+}
+.gpa-review-fields textarea {
+  min-height: 93px;
+}
+.gpa-review-confirm {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.6875rem;
+  color: #526e65;
+  font-weight: 400;
+  line-height: 1.8;
+  margin: 0 23px 8px;
+}
+#gpa-root .gpa-review-confirm input[type='checkbox'] {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  flex: none;
+  margin: 3px 0 0;
+}
+.gpa-review-note {
+  font-size: 0.5625rem;
+  color: #596c62;
+  line-height: 1.8;
+  margin: 0 23px 22px;
+}
+.gpa-review-stale {
+  margin: 0 23px 17px;
+  padding: 11px 13px;
+  border: 1px solid #eee5d1;
+  background: #fdfbf5;
+  color: #baa379;
+  border-radius: 6px;
+  font-size: 0.6875rem;
+  line-height: 1.8;
+}
+.gpa-save-bar {
+  position: sticky;
+  bottom: 15px;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 17px;
+  padding: 17px 21px;
+  border: 1px solid #d7e5df;
+  background: #f8fcf9f2;
+  box-shadow: 0 6px 28px #3a6e5610;
+  backdrop-filter: blur(7px);
+  border-radius: 10px;
+  margin: 5px 0 12px;
+}
+.gpa-save-bar strong {
+  font-size: 0.75rem;
+  color: #7ca28b;
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.gpa-save-bar strong.dirty {
+  color: #b29b70;
+}
+.gpa-save-bar strong.conflict {
+  color: #b18475;
+}
+.gpa-save-bar small {
+  font-size: 0.5625rem;
+  color: #a0b1a8;
+  display: block;
+  line-height: 1.6;
+}
+.gpa-save-bar button {
+  font-size: 0.75rem;
+  white-space: nowrap;
+  padding: 10px 14px;
+}
+.gpa-editor-links {
+  display: flex;
+  justify-content: flex-start;
+  gap: 17px;
+  flex-wrap: wrap;
+  margin: 6px 0 22px;
+}
+.gpa-editor-links button {
+  font-size: 0.625rem;
+  padding: 5px 0;
+  font-weight: 500;
+  color: #90aaa1;
+  background: none;
+  box-shadow: none;
+}
+.gpa-history {
+  padding: 0;
+}
+.gpa-history-count {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 6px;
+  border: 1px solid #e2e9ec;
+  background: #f7fafb;
+  color: #a9b8bf;
+  font-size: 0.625rem;
+  flex: none;
+}
+.gpa-history ol {
+  list-style: none;
+  margin: 1px 23px 21px;
+  padding: 0;
+  max-height: 250px;
+  overflow: auto;
+}
+.gpa-history li {
+  position: relative;
+  padding: 0 0 19px 17px;
+  margin-left: 3px;
+  border-left: 1px solid #dce9e2;
+}
+.gpa-history li:before {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: -3px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #a4c0b1;
+  box-shadow: 0 0 0 3px white;
+}
+.gpa-history li:last-child {
+  padding-bottom: 0;
+}
+.gpa-history time {
+  font-size: 0.5625rem;
+  color: #aebdc2;
+  line-height: 1.6;
+}
+.gpa-history li p {
+  font-size: 0.6875rem;
+  color: #87a0a8;
+  line-height: 1.7;
+  margin: 4px 0 0;
+}
+.gpa-no-history {
+  font-size: 0.6875rem;
+  color: #a3b5bc;
+  padding: 0 23px 20px;
+  margin: 0;
+}
+.gpa-session-note {
+  margin: 26px 0 0;
+  font-size: 0.6875rem;
+  line-height: 1.8;
+  color: #92a69e;
+  border-top: 1px solid #e0e9e4;
+  padding-top: 18px;
+}
+.gpa-select-student,
+.gpa-editor-loading {
+  min-height: 420px;
+  border: 1px solid #dfe9eb;
+  border-radius: 11px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 45px;
+  color: #9bb0b4;
+  font-size: 0.875rem;
+}
+.gpa-select-student > span {
+  font:
+    500 1.5rem/1 Georgia,
+    serif;
+  border: 1px solid #dce9e1;
+  color: #89ae99;
+  background: #f1f8f2;
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+.gpa-select-student h3 {
+  color: #75969f;
+  font-size: 1.125rem;
+  margin: 0 0 13px;
+}
+.gpa-select-student p {
+  font-size: 0.8125rem;
+  color: #9cb1b7;
+  max-width: 330px;
+  line-height: 1.8;
+}
+.gpa-inline-error {
+  font-size: 0.8125rem;
+  color: #a76f60;
+  background: #fdf4f0;
+  border: 1px solid #edddd5;
+  border-radius: 8px;
+  padding: 15px 17px;
+  line-height: 1.8;
+  margin: 0 0 20px;
+}
+.gpa-inline-error button {
+  font-size: 0.75rem;
+}
+.gpa-conflict {
+  border: 1px solid #ead7c8;
+  border-left: 3px solid #be9b75;
+  border-radius: 9px;
+  background: #fdf9f2;
+  padding: 19px 21px;
+  margin: 0 0 20px;
+}
+.gpa-conflict strong {
+  font-size: 0.8125rem;
+  color: #ab8d65;
+  line-height: 1.7;
+}
+.gpa-conflict p {
+  font-size: 0.75rem;
+  color: #b09d80;
+  line-height: 1.85;
+  margin: 9px 0 15px;
+}
+.gpa-conflict > div {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.gpa-conflict button {
+  font-size: 0.6875rem;
+  padding: 8px 11px;
+}
+.gpa-dialog {
+  width: min(1000px, 95vw);
+  max-width: 1000px;
+  padding: 0;
+  border-radius: 13px;
+  border: 1px solid #d4e1e4;
+  color: #315a68;
+  max-height: 91vh;
+}
+.gpa-dialog::backdrop {
+  background: #15394470;
+  backdrop-filter: blur(3px);
+}
+.gpa-dialog > .dialog-head {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  border-bottom: 1px solid #e1e9ed;
+}
+.gpa-dialog .dialog-head h2 {
+  font-size: 1.2rem;
+  color: #4c7480;
+}
+.gpa-dialog-body {
+  padding: 26px;
+}
+.gpa-dialog-body > p {
+  font-size: 0.875rem;
+  color: #809ca5;
+  line-height: 1.9;
+}
+.gpa-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin: 24px 0;
+}
+.gpa-compare-grid section {
+  min-width: 0;
+}
+.gpa-compare-grid h3 {
+  font-size: 1rem;
+  color: #658993;
+  margin: 0 0 10px;
+}
+.gpa-compare-grid p {
+  font-size: 0.8125rem;
+  color: #94a9ad;
+  margin: 0 0 15px;
+}
+.gpa-compare-table {
+  max-height: 360px;
+  overflow: auto;
+  border: 1px solid #dfe8ec;
+  border-radius: 8px;
+}
+.gpa-compare-table table {
+  font-size: 0.8125rem;
+  min-width: 400px;
+  border-collapse: collapse;
+  width: 100%;
+}
+.gpa-compare-table td,
+.gpa-compare-table th {
+  padding: 12px 13px;
+  font-size: 0.75rem;
+  color: #87a0a8;
+  border-color: #e7eef0;
+  font-weight: 400;
+}
+.gpa-compare-table th {
+  background: #f4f8fa;
+  font-size: 0.625rem;
+  color: #9bb0ba;
+  position: sticky;
+  top: 0;
+}
+.gpa-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 11px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  padding-top: 19px;
+  border-top: 1px solid #e3ecef;
+}
+.gpa-dialog-actions button {
+  font-size: 0.8125rem;
+}
+.gpa-formula {
+  background: #f1f8f4;
+  border: 1px solid #d9e7de;
+  border-radius: 9px;
+  padding: 21px;
+  text-align: center;
+  color: #6c9c81;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 23px;
+}
+.gpa-scale-table {
+  border: 1px solid #e0e9ed;
+  border-radius: 8px;
+  overflow: auto;
+  margin: 23px 0;
+}
+.gpa-scale-table table {
+  font-size: 0.875rem;
+  width: 100%;
+  border-collapse: collapse;
+}
+.gpa-scale-table td,
+.gpa-scale-table th {
+  padding: 13px 18px;
+  color: #8a9fa8;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  border-color: #e7edf0;
+}
+.gpa-scale-table th {
+  background: #f5f9fa;
+  color: #9eafb7;
+  font-size: 0.6875rem;
+}
+.gpa-dialog .gpa-policy-note {
+  display: block;
+  margin: 0;
+  font-size: 0.8125rem;
+}
+.gpa-archive {
+  border: 1px solid #e0e9ed;
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin: 15px 0;
+}
+.gpa-archive summary {
+  font-size: 0.8125rem;
+  color: #91a8b1;
+  line-height: 1.8;
+  cursor: pointer;
+}
+.gpa-archive pre {
+  font:
+    0.75rem/1.8 Consolas,
+    monospace;
+  background: #f6f9fa;
+  border: 1px solid #e1eaee;
+  color: #9caeb6;
+  border-radius: 6px;
+  padding: 17px;
+  max-height: 340px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.gpa-dialog .icon {
+  font-size: 1.5rem;
+  padding: 5px 12px;
+  background: none;
+  color: #9bb1ba;
+}
+.gpa-detail-card label input,
+.gpa-detail-card label textarea,
+.gpa-detail-card label select {
+  width: 100%;
+  box-sizing: border-box;
+}
+.gpa-module [hidden],
+.gpa-dialog [hidden] {
+  display: none !important;
+}
+@media (min-width: 1650px) {
+  .gpa-layout {
+    grid-template-columns: 330px minmax(0, 1fr);
+    gap: 27px;
+  }
+  .gpa-student-main > strong {
+    font-size: 0.8125rem;
+  }
+  .gpa-student-main > small {
+    font-size: 0.625rem;
+  }
+  .gpa-student-state {
+    font-size: 0.5625rem;
+  }
+  .gpa-live-total {
+    padding: 25px 27px;
+  }
+  .gpa-intro {
+    padding: 29px 31px;
+  }
+}
+@media (max-width: 1420px) {
+  .gpa-layout {
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 18px;
+  }
+  .gpa-roster-head {
+    padding: 18px 16px 15px;
+  }
+  .gpa-roster-tools {
+    padding: 16px 13px 0;
+  }
+  .gpa-student {
+    gap: 8px;
+    padding: 12px 8px;
+  }
+  .gpa-student-avatar {
+    width: 29px;
+    height: 29px;
+    font-size: 0.5625rem;
+  }
+  .gpa-student-main > strong {
+    font-size: 0.6875rem;
+  }
+  .gpa-student-main > small {
+    font-size: 0.5rem;
+  }
+  .gpa-student-state {
+    font-size: 0.5rem;
+  }
+  .gpa-student-score {
+    font-size: 0.8125rem;
+    min-width: 32px;
+  }
+  .gpa-live-total {
+    padding: 19px;
+  }
+  .gpa-live-total strong {
+    font-size: 2.05rem;
+  }
+  .gpa-live-band {
+    max-width: 165px;
+  }
+  .gpa-detail-card {
+    padding: 20px;
+  }
+  .gpa-detail-card.gpa-grades-card,
+  .gpa-detail-card.gpa-review-card,
+  .gpa-detail-card.gpa-history {
+    padding: 0;
+  }
+  .gpa-grades-title {
+    padding: 20px 20px 16px;
+  }
+  .gpa-grade-toolbar {
+    padding: 0 20px 15px;
+  }
+  .gpa-review-fields {
+    padding: 0 20px 17px;
+    grid-template-columns: 1fr;
+  }
+  .gpa-review-confirm {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .gpa-review-note {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .gpa-exams-callout {
+    padding: 17px 20px;
+    gap: 14px;
+  }
+  .gpa-exams-callout p {
+    font-size: 0.625rem;
+  }
+  .gpa-save-bar {
+    padding: 15px 18px;
+  }
+  .gpa-save-bar button {
+    font-size: 0.6875rem;
+  }
+  .gpa-metric {
+    padding: 18px;
+  }
+  .gpa-metric > span {
+    font-size: 0.75rem;
+  }
+  .gpa-metric strong {
+    font-size: 1.75rem;
+  }
+  .gpa-metric small {
+    font-size: 0.625rem;
+  }
+  .gpa-year-card {
+    padding: 14px 12px;
+  }
+  .gpa-year-card > span {
+    font-size: 0.6875rem;
+  }
+  .gpa-year-card > strong {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 1180px) {
+  .gpa-layout {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .gpa-roster.card {
+    position: static;
+  }
+  .gpa-students {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-height: 280px;
+    gap: 5px;
+    padding: 0 12px 13px;
+  }
+  .gpa-student {
+    padding: 13px;
+    gap: 12px;
+    margin: 0;
+  }
+  .gpa-student-avatar {
+    width: 37px;
+    height: 37px;
+    font-size: 0.6875rem;
+  }
+  .gpa-student-main > strong {
+    font-size: 0.8125rem;
+  }
+  .gpa-student-main > small {
+    font-size: 0.625rem;
+  }
+  .gpa-student-state {
+    font-size: 0.5625rem;
+  }
+  .gpa-student-score {
+    font-size: 0.9375rem;
+    min-width: 39px;
+  }
+  .gpa-roster-tools {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 21px;
+    padding: 18px 20px 0;
+  }
+  .gpa-search-label {
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: 12px;
+    font-size: 0.75rem;
+  }
+  .gpa-search-label input {
+    font-size: 0.875rem;
+  }
+  .gpa-filter-chips {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    margin: 0;
+  }
+  .gpa-filter-chips button {
+    font-size: 0.6875rem;
+  }
+  .gpa-small-filters {
+    grid-column: 2;
+    grid-row: 1/3;
+    align-self: start;
+    gap: 13px;
+  }
+  .gpa-small-filters label {
+    font-size: 0.6875rem;
+  }
+  .gpa-small-filters select {
+    font-size: 0.8125rem;
+    min-height: 41px;
+  }
+  .gpa-roster-head {
+    padding: 19px 21px 16px;
+  }
+  .gpa-roster-head button {
+    font-size: 0.75rem;
+  }
+  .gpa-roster-count {
+    padding: 15px 21px 12px;
+    font-size: 0.6875rem;
+  }
+  .gpa-student-heading {
+    margin-top: 1px;
+  }
+  .gpa-live-total {
+    padding: 25px;
+  }
+  .gpa-live-total strong {
+    font-size: 2.3rem;
+  }
+  .gpa-live-band {
+    max-width: 240px;
+  }
+  .gpa-live-total > div > span {
+    font-size: 0.8125rem;
+  }
+  .gpa-live-total small {
+    font-size: 0.75rem;
+  }
+  .gpa-live-band p {
+    font-size: 0.6875rem;
+  }
+  .gpa-badge {
+    font-size: 0.6875rem;
+  }
+  .gpa-year-grid {
+    gap: 15px;
+  }
+  .gpa-year-card {
+    padding: 19px 17px;
+  }
+  .gpa-year-card > span {
+    font-size: 0.8125rem;
+  }
+  .gpa-year-card > span > small {
+    font-size: 0.625rem;
+  }
+  .gpa-year-card > strong {
+    font-size: 1.5rem;
+  }
+  .gpa-year-card > small {
+    font-size: 0.6875rem;
+  }
+  .gpa-semester-pair span {
+    font-size: 0.625rem;
+  }
+  .gpa-semester-pair b {
+    font-size: 0.5625rem;
+  }
+  .gpa-detail-card {
+    padding: 23px;
+  }
+  .gpa-grades-title {
+    padding: 22px 23px 17px;
+  }
+  .gpa-grades-title h3 {
+    font-size: 1rem;
+  }
+  .gpa-grades-title p {
+    font-size: 0.75rem;
+  }
+  .gpa-grades-title > button {
+    font-size: 0.75rem;
+  }
+  .gpa-grade-toolbar {
+    padding: 0 23px 17px;
+  }
+  .gpa-year-tabs button {
+    font-size: 0.6875rem;
+  }
+  .gpa-grade-toolbar > small {
+    font-size: 0.625rem;
+  }
+  .gpa-exams-callout {
+    padding: 20px 23px;
+  }
+  .gpa-exams-callout strong {
+    font-size: 0.8125rem;
+  }
+  .gpa-exams-callout p {
+    font-size: 0.6875rem;
+  }
+  .gpa-exams-callout button {
+    font-size: 0.75rem;
+  }
+  .gpa-review-fields {
+    grid-template-columns: 1fr 1.4fr;
+    padding: 2px 23px 19px;
+  }
+  .gpa-review-fields label {
+    font-size: 0.75rem;
+  }
+  .gpa-review-confirm {
+    font-size: 0.75rem;
+    margin-left: 23px;
+    margin-right: 23px;
+  }
+  .gpa-review-note {
+    font-size: 0.625rem;
+    margin-left: 23px;
+    margin-right: 23px;
+  }
+  .gpa-save-bar {
+    padding: 18px 22px;
+  }
+  .gpa-save-bar strong {
+    font-size: 0.8125rem;
+  }
+  .gpa-save-bar small {
+    font-size: 0.6875rem;
+  }
+  .gpa-save-bar button {
+    font-size: 0.8125rem;
+  }
+  .gpa-editor-links button {
+    font-size: 0.6875rem;
+  }
+  .gpa-history time {
+    font-size: 0.625rem;
+  }
+  .gpa-history li p {
+    font-size: 0.75rem;
+  }
+  .gpa-history-count {
+    font-size: 0.6875rem;
+  }
+  .gpa-no-history {
+    font-size: 0.75rem;
+  }
+  .gpa-student-heading h2 {
+    font-size: 1.5rem;
+  }
+  .gpa-student-heading p:not(.eyebrow) {
+    font-size: 0.8125rem;
+  }
+  .gpa-student-heading .eyebrow {
+    font-size: 0.625rem;
+  }
+  .gpa-revision {
+    font-size: 0.6875rem;
+  }
+  .gpa-record-meta > label {
+    font-size: 0.75rem;
+  }
+  .gpa-record-meta input {
+    font-size: 0.875rem;
+  }
+  .gpa-saved-reference > span {
+    font-size: 0.625rem;
+  }
+  .gpa-saved-reference > strong {
+    font-size: 0.875rem;
+  }
+  .gpa-saved-reference > small {
+    font-size: 0.625rem;
+  }
+}
+@media (max-width: 800px) {
+  .gpa-intro {
+    padding: 22px;
+    align-items: flex-start;
+  }
+  .gpa-intro h2 {
+    font-size: 1.4rem;
+  }
+  .gpa-intro p:not(.eyebrow) {
+    font-size: 0.8125rem;
+  }
+  .gpa-intro-actions {
+    gap: 10px;
+  }
+  .gpa-intro .eyebrow {
+    font-size: 0.5625rem;
+  }
+  .gpa-threshold {
+    font-size: 0.625rem;
+    padding: 6px 9px;
+  }
+  .gpa-threshold b {
+    font-size: 0.8125rem;
+  }
+  .gpa-download {
+    font-size: 0.6875rem;
+    padding: 8px 10px;
+  }
+  .gpa-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .gpa-metric {
+    padding: 20px;
+  }
+  .gpa-metric > span {
+    font-size: 0.8125rem;
+  }
+  .gpa-metric strong {
+    font-size: 1.9rem;
+  }
+  .gpa-metric small {
+    font-size: 0.6875rem;
+  }
+  .gpa-policy-note {
+    padding: 15px 17px;
+    font-size: 0.75rem;
+    gap: 11px;
+  }
+  .gpa-note-symbol {
+    width: 19px;
+    height: 19px;
+    font-size: 0.6875rem;
+  }
+  .gpa-students {
+    max-height: 310px;
+  }
+  .gpa-roster-tools {
+    gap: 0 17px;
+  }
+  .gpa-student-main > strong {
+    font-size: 0.75rem;
+  }
+  .gpa-student-main > small {
+    font-size: 0.5625rem;
+  }
+  .gpa-student-score {
+    font-size: 0.875rem;
+  }
+  .gpa-student-state {
+    font-size: 0.5rem;
+  }
+  .gpa-student {
+    gap: 10px;
+    padding: 12px 10px;
+  }
+  .gpa-student-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 0.625rem;
+  }
+  .gpa-live-total {
+    padding: 22px;
+  }
+  .gpa-live-total > div > span {
+    font-size: 0.75rem;
+  }
+  .gpa-live-total small {
+    font-size: 0.6875rem;
+  }
+  .gpa-live-band p {
+    font-size: 0.625rem;
+  }
+  .gpa-live-band {
+    max-width: 180px;
+  }
+  .gpa-year-grid {
+    gap: 10px;
+  }
+  .gpa-year-card {
+    padding: 17px 14px;
+  }
+  .gpa-review-fields {
+    grid-template-columns: 1fr;
+  }
+  .gpa-record-meta {
+    gap: 21px;
+  }
+  .gpa-detail-card {
+    padding: 21px;
+  }
+  .gpa-grades-title {
+    padding: 21px;
+  }
+  .gpa-grade-toolbar {
+    padding: 0 21px 16px;
+  }
+  .gpa-grades-title p {
+    font-size: 0.6875rem;
+  }
+  .gpa-exams-callout {
+    padding: 19px 21px;
+  }
+  .gpa-review-fields {
+    padding: 0 21px 19px;
+  }
+  .gpa-compare-grid {
+    grid-template-columns: 1fr;
+  }
+  .gpa-dialog-body {
+    padding: 22px;
+  }
+  .gpa-dialog .dialog-head h2 {
+    font-size: 1.1rem;
+  }
+  .gpa-history .gpa-grades-title {
+    padding-bottom: 15px;
+  }
+  .gpa-session-note {
+    font-size: 0.6875rem;
+  }
+}
+@media (max-width: 560px) {
+  .gpa-intro {
+    display: block;
+    padding: 21px 20px;
+  }
+  .gpa-intro h2 {
+    font-size: 1.3rem;
+  }
+  .gpa-intro-actions {
+    margin-top: 18px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .gpa-threshold {
+    font-size: 0.625rem;
+  }
+  .gpa-download {
+    font-size: 0.6875rem;
+  }
+  .gpa-metrics {
+    gap: 10px;
+    margin-bottom: 17px;
+  }
+  .gpa-metric {
+    padding: 17px;
+  }
+  .gpa-metric:before {
+    left: 17px;
+  }
+  .gpa-metric > span {
+    font-size: 0.75rem;
+  }
+  .gpa-metric strong {
+    font-size: 1.75rem;
+  }
+  .gpa-metric small {
+    font-size: 0.625rem;
+  }
+  .gpa-policy-note {
+    font-size: 0.75rem;
+    margin-bottom: 20px;
+    padding: 15px;
+    gap: 9px;
+  }
+  .gpa-policy-note strong {
+    font-weight: 600;
+  }
+  .gpa-roster-head {
+    padding: 18px 18px 15px;
+  }
+  .gpa-roster-tools {
+    display: block;
+    padding: 16px 17px 0;
+  }
+  .gpa-search-label {
+    font-size: 0.75rem;
+    margin-bottom: 13px;
+  }
+  .gpa-search-label input {
+    font-size: 0.875rem;
+    min-height: 42px;
+  }
+  .gpa-filter-chips {
+    margin-bottom: 16px;
+    gap: 7px;
+  }
+  .gpa-filter-chips button {
+    font-size: 0.6875rem;
+    padding: 7px 10px;
+  }
+  .gpa-small-filters {
+    gap: 12px;
+  }
+  .gpa-small-filters label {
+    font-size: 0.6875rem;
+  }
+  .gpa-small-filters select {
+    font-size: 0.8125rem;
+    min-height: 39px;
+  }
+  .gpa-students {
+    display: block;
+    max-height: 290px;
+    padding: 0 9px 12px;
+  }
+  .gpa-student {
+    padding: 14px 11px;
+    gap: 11px;
+    margin-bottom: 4px;
+  }
+  .gpa-student-avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 0.6875rem;
+  }
+  .gpa-student-main > strong {
+    font-size: 0.8125rem;
+  }
+  .gpa-student-main > small {
+    font-size: 0.625rem;
+  }
+  .gpa-student-state {
+    font-size: 0.5625rem;
+  }
+  .gpa-student-score {
+    font-size: 0.9375rem;
+    min-width: 40px;
+  }
+  .gpa-student-score small {
+    font-size: 0.5rem;
+  }
+  .gpa-roster-count {
+    font-size: 0.625rem;
+    padding: 16px 18px 11px;
+  }
+  .gpa-layout {
+    gap: 24px;
+  }
+  .gpa-student-heading {
+    gap: 13px;
+    margin-bottom: 18px;
+  }
+  .gpa-student-heading h2 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+  .gpa-student-heading p:not(.eyebrow) {
+    font-size: 0.75rem;
+  }
+  .gpa-student-heading .eyebrow {
+    font-size: 0.5rem;
+    letter-spacing: 1.2px;
+  }
+  .gpa-revision {
+    font-size: 0.5625rem;
+    padding: 6px 7px;
+  }
+  .gpa-detail-card {
+    padding: 17px;
+    border-radius: 10px;
+  }
+  .gpa-live-total {
+    display: block;
+    padding: 20px;
+    margin-bottom: 13px;
+  }
+  .gpa-live-total > div > span {
+    font-size: 0.75rem;
+  }
+  .gpa-live-total strong {
+    font-size: 2.25rem;
+  }
+  .gpa-live-total small {
+    font-size: 0.6875rem;
+  }
+  .gpa-live-band {
+    text-align: left;
+    max-width: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .gpa-live-band p {
+    font-size: 0.625rem;
+    line-height: 1.7;
+    margin: 0;
+    flex: 1;
+  }
+  .gpa-badge {
+    font-size: 0.625rem;
+    flex: none;
+  }
+  .gpa-year-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .gpa-year-card {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 3px 12px;
+    padding: 15px 16px;
+    align-items: center;
+  }
+  .gpa-year-card > span {
+    font-size: 0.8125rem;
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .gpa-year-card > span > small {
+    font-size: 0.5625rem;
+    display: inline;
+    margin-left: 8px;
+  }
+  .gpa-year-card > strong {
+    font-size: 1.3rem;
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    text-align: right;
+  }
+  .gpa-year-card > small {
+    font-size: 0.625rem;
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .gpa-semester-pair {
+    grid-column: 1/-1;
+    grid-row: 3;
+    margin-top: 7px;
+    padding-top: 9px;
+    justify-content: flex-start;
+    gap: 19px;
+  }
+  .gpa-semester-pair span {
+    font-size: 0.625rem;
+  }
+  .gpa-semester-pair b {
+    font-size: 0.5625rem;
+  }
+  .gpa-record-meta {
+    display: block;
+    margin-top: 17px;
+  }
+  .gpa-record-meta > label {
+    font-size: 0.75rem;
+    max-width: none;
+  }
+  .gpa-record-meta input {
+    font-size: 0.875rem;
+    min-height: 42px;
+  }
+  .gpa-saved-reference {
+    text-align: left;
+    margin-top: 14px;
+    padding-top: 13px;
+    border-top: 1px solid #e6edef;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .gpa-saved-reference > span {
+    font-size: 0.5625rem;
+  }
+  .gpa-saved-reference > strong {
+    font-size: 0.8125rem;
+    margin: 0;
+  }
+  .gpa-saved-reference > small {
+    font-size: 0.5625rem;
+    flex-basis: 100%;
+  }
+  .gpa-grades-title {
+    padding: 19px 18px 16px;
+    display: block;
+  }
+  .gpa-grades-title h3 {
+    font-size: 0.9375rem;
+  }
+  .gpa-grades-title p {
+    font-size: 0.6875rem;
+    line-height: 1.8;
+  }
+  .gpa-grades-title > button {
+    font-size: 0.75rem;
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+  }
+  .gpa-grade-toolbar {
+    padding: 0 18px 15px;
+    gap: 11px;
+  }
+  .gpa-year-tabs {
+    gap: 5px;
+  }
+  .gpa-year-tabs button {
+    font-size: 0.625rem;
+    padding: 7px 9px;
+  }
+  .gpa-grade-toolbar > small {
+    font-size: 0.5625rem;
+  }
+  .gpa-grade-table {
+    min-width: 855px;
+  }
+  .gpa-grade-table input,
+  .gpa-grade-table select {
+    font-size: 0.8125rem;
+  }
+  .gpa-grade-foot {
+    padding: 13px 15px;
+    gap: 12px;
+  }
+  .gpa-grade-foot button {
+    font-size: 0.6875rem;
+  }
+  .gpa-exams-callout {
+    display: block;
+    padding: 18px;
+  }
+  .gpa-exams-callout strong {
+    font-size: 0.75rem;
+  }
+  .gpa-exams-callout p {
+    font-size: 0.6875rem;
+    line-height: 1.8;
+  }
+  .gpa-exams-callout button {
+    font-size: 0.75rem;
+    width: 100%;
+    margin-top: 14px;
+    padding: 10px;
+  }
+  .gpa-review-card .gpa-grades-title > .gpa-badge {
+    margin-top: 12px;
+    max-width: none;
+  }
+  .gpa-review-fields {
+    padding: 0 18px 17px;
+    gap: 16px;
+  }
+  .gpa-review-fields label {
+    font-size: 0.75rem;
+  }
+  .gpa-review-fields select,
+  .gpa-review-fields textarea {
+    font-size: 0.875rem;
+  }
+  .gpa-review-confirm {
+    font-size: 0.6875rem;
+    margin: 0 18px 9px;
+    gap: 8px;
+  }
+  .gpa-review-note {
+    font-size: 0.625rem;
+    margin: 0 18px 19px;
+  }
+  .gpa-review-stale {
+    margin: 0 18px 15px;
+    font-size: 0.6875rem;
+    line-height: 1.8;
+  }
+  .gpa-save-bar {
+    position: sticky;
+    bottom: 11px;
+    padding: 15px 16px;
+    gap: 10px;
+    display: block;
+    background: #f8fcfa;
+    border-radius: 9px;
+  }
+  .gpa-save-bar strong {
+    font-size: 0.75rem;
+  }
+  .gpa-save-bar small {
+    font-size: 0.625rem;
+  }
+  .gpa-save-bar button {
+    font-size: 0.8125rem;
+    margin-top: 13px;
+    padding: 11px;
+    width: 100%;
+  }
+  .gpa-editor-links {
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .gpa-editor-links button {
+    font-size: 0.625rem;
+  }
+  .gpa-history .gpa-grades-title {
+    display: flex;
+    align-items: center;
+    padding: 19px 18px 15px;
+  }
+  .gpa-history .gpa-grades-title h3 {
+    font-size: 0.9375rem;
+  }
+  .gpa-history ol {
+    margin: 0 18px 20px;
+  }
+  .gpa-history time {
+    font-size: 0.5625rem;
+  }
+  .gpa-history li p {
+    font-size: 0.6875rem;
+  }
+  .gpa-no-history {
+    font-size: 0.6875rem;
+    padding: 0 18px 20px;
+  }
+  .gpa-session-note {
+    font-size: 0.625rem;
+    line-height: 1.9;
+    margin-top: 23px;
+    padding-top: 17px;
+  }
+  .gpa-conflict {
+    padding: 17px 18px;
+  }
+  .gpa-conflict strong {
+    font-size: 0.75rem;
+    line-height: 1.7;
+  }
+  .gpa-conflict p {
+    font-size: 0.6875rem;
+  }
+  .gpa-conflict button {
+    font-size: 0.6875rem;
+    flex: 1;
+    min-width: 125px;
+  }
+  .gpa-inline-error {
+    padding: 14px 16px;
+    font-size: 0.75rem;
+    line-height: 1.8;
+  }
+  .gpa-select-student,
+  .gpa-editor-loading {
+    min-height: 300px;
+    padding: 30px;
+  }
+  .gpa-select-student h3 {
+    font-size: 1rem;
+  }
+  .gpa-select-student p {
+    font-size: 0.8125rem;
+  }
+  .gpa-dialog-body {
+    padding: 20px;
+  }
+  .gpa-dialog .dialog-head {
+    padding: 18px 20px;
+  }
+  .gpa-dialog .dialog-head h2 {
+    font-size: 1rem;
+  }
+  .gpa-dialog-body > p {
+    font-size: 0.8125rem;
+  }
+  .gpa-formula {
+    font-size: 0.875rem;
+    padding: 18px;
+    line-height: 1.8;
+  }
+  .gpa-scale-table td,
+  .gpa-scale-table th {
+    font-size: 0.75rem;
+    padding: 12px 14px;
+  }
+  .gpa-dialog .gpa-policy-note {
+    font-size: 0.75rem;
+  }
+  .gpa-compare-grid {
+    gap: 24px;
+  }
+  .gpa-compare-grid h3 {
+    font-size: 0.9375rem;
+  }
+  .gpa-compare-grid p {
+    font-size: 0.75rem;
+  }
+  .gpa-dialog-actions button {
+    font-size: 0.75rem;
+    width: 100%;
+  }
+  .gpa-archive {
+    padding: 15px;
+  }
+  .gpa-archive summary {
+    font-size: 0.75rem;
+  }
+  .gpa-archive pre {
+    font-size: 0.6875rem;
+    padding: 13px;
+  }
+  .gpa-dialog {
+    max-height: 93dvh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gpa-module *,
+  .gpa-dialog * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+@media print {
+  .gpa-roster,
+  .gpa-intro-actions,
+  .gpa-grade-foot,
+  .gpa-exams-callout,
+  .gpa-save-bar,
+  .gpa-editor-links,
+  .gpa-review-confirm,
+  .gpa-remove {
+    display: none !important;
+  }
+  .gpa-layout {
+    display: block;
+  }
+  .gpa-metrics {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .gpa-detail-card {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+  .gpa-grade-table-wrap {
+    max-height: none;
+    overflow: visible;
+  }
+  .gpa-grade-table {
+    min-width: 0;
+    font-size: 10pt;
+  }
+  .gpa-grade-table input,
+  .gpa-grade-table select {
+    border: 0;
+    padding: 0;
+  }
+  .gpa-policy-note {
+    background: white;
+    color: black;
+    border: 1px solid #aaa;
+  }
+  .gpa-year-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .gpa-live-total {
+    background: white;
+  }
+  .gpa-save-bar {
+    position: static;
+  }
+}
+
+/* Readability takes priority over compact metadata at every breakpoint. */
+.gpa-module .gpa-roster-head h3 {
+  font-size: 1rem;
+}
+.gpa-module .gpa-search-label,
+.gpa-module .gpa-small-filters label {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-search-label input,
+.gpa-module .gpa-small-filters select {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-filter-chips button {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-student-main > strong {
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+.gpa-module .gpa-student-main > small {
+  font-size: 0.75rem;
+  line-height: 1.65;
+}
+.gpa-module .gpa-student-state {
+  font-size: 0.6875rem;
+  line-height: 1.6;
+}
+.gpa-module .gpa-student-score {
+  font-size: 1rem;
+}
+.gpa-module .gpa-student-score small {
+  font-size: 0.625rem;
+}
+.gpa-module .gpa-roster-count {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-roster-head button {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-student {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.gpa-module .gpa-metric > span {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-metric small {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-policy-note {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-intro p:not(.eyebrow) {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-download {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-threshold {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-student-heading p:not(.eyebrow) {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-revision {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-live-total > div > span {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-live-total small {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-live-band p {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-badge {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-year-card > span {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-year-card > span > small,
+.gpa-module .gpa-year-card > small {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-semester-pair span {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-semester-pair b {
+  font-size: 0.6875rem;
+}
+.gpa-module .gpa-record-meta > label {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-record-meta input {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-saved-reference > span,
+.gpa-module .gpa-saved-reference > small {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-saved-reference > strong {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-grades-title h3 {
+  font-size: 1rem;
+}
+.gpa-module .gpa-grades-title p {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-grades-title > button {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-year-tabs button {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-grade-toolbar > small {
+  font-size: 0.6875rem;
+}
+.gpa-module .gpa-grade-table th {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-grade-table input,
+.gpa-module .gpa-grade-table select {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-grade-table input::placeholder {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-grade-table .gpa-number {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-auto-letter {
+  font-size: 1rem;
+}
+.gpa-module .gpa-auto-points {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-manual-grade,
+.gpa-module .gpa-check-label {
+  font-size: 0.6875rem;
+}
+.gpa-module .gpa-imported-note {
+  font-size: 0.625rem;
+}
+.gpa-module .gpa-grade-foot button {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-exams-callout strong {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-exams-callout p {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-exams-callout button {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-review-fields label {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-review-fields select,
+.gpa-module .gpa-review-fields textarea {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-review-confirm {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-review-note {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-review-stale {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-save-bar strong {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-save-bar small {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-save-bar button {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-editor-links button {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-history time {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-history li p,
+.gpa-module .gpa-no-history {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-session-note {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-conflict strong {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-conflict p {
+  font-size: 0.8125rem;
+}
+.gpa-module .gpa-conflict button {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-inline-error {
+  font-size: 0.875rem;
+}
+.gpa-module .gpa-history-count {
+  font-size: 0.75rem;
+}
+.gpa-module .gpa-empty p {
+  font-size: 0.875rem;
+}
+@media (max-width: 560px) {
+  .gpa-module .gpa-student-main > strong {
+    font-size: 0.875rem;
+  }
+  .gpa-module .gpa-student-main > small {
+    font-size: 0.75rem;
+  }
+  .gpa-module .gpa-year-card > span > small {
+    display: block;
+    margin-left: 0;
+  }
+  .gpa-module .gpa-intro-actions {
+    gap: 10px;
+  }
+  .gpa-module .gpa-live-band {
+    display: block;
+  }
+  .gpa-module .gpa-live-band p {
+    margin-top: 10px;
+  }
+  .gpa-module .gpa-save-bar {
+    bottom: 9px;
+  }
+  .gpa-module .gpa-grade-table {
+    min-width: 920px;
+  }
+  .gpa-module .gpa-grade-table th:nth-child(7) {
+    width: 170px;
+  }
+}

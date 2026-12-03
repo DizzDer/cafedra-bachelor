@@ -1,0 +1,441 @@
+{
+  "teacher": "Үлгі Айдана Ерланқызы",
+  "position": "Оқытушы / Преподаватель · DEMO",
+  "year": "2026/2027",
+  "language": "kk",
+  "workload": [
+    {
+      "course": "2",
+      "term": "3",
+      "subject": "Бағдарламалау негіздері / Основы программирования",
+      "students": "25",
+      "program": "DEMO — Оқу бағдарламасының үлгісі",
+      "credits": "3",
+      "auditory": "45",
+      "lecture": "15",
+      "practice": "30",
+      "lab": "",
+      "outside": "",
+      "training": "",
+      "industry": "",
+      "pedagogical": "",
+      "research_practice": "",
+      "research": "",
+      "thesis": "",
+      "gak": "",
+      "diploma": "",
+      "hours": "45",
+      "semester": "1",
+      "language": "Қазақша / Русский",
+      "other": "",
+      "source_ref": "DEMO · синтетикалық үлгі / синтетический пример"
+    },
+    {
+      "course": "2",
+      "term": "3",
+      "subject": "Деректер базасы / Базы данных",
+      "students": "25",
+      "program": "DEMO — Оқу бағдарламасының үлгісі",
+      "credits": "3",
+      "auditory": "45",
+      "lecture": "15",
+      "practice": "30",
+      "lab": "",
+      "outside": "",
+      "training": "",
+      "industry": "",
+      "pedagogical": "",
+      "research_practice": "",
+      "research": "",
+      "thesis": "",
+      "gak": "",
+      "diploma": "",
+      "hours": "45",
+      "semester": "1",
+      "language": "Қазақша / Русский",
+      "other": "",
+      "source_ref": "DEMO · синтетикалық үлгі / синтетический пример"
+    },
+    {
+      "course": "2",
+      "term": "3",
+      "subject": "Ақпараттық жүйелер / Информационные системы",
+      "students": "25",
+      "program": "DEMO — Оқу бағдарламасының үлгісі",
+      "credits": "3",
+      "auditory": "45",
+      "lecture": "15",
+      "practice": "30",
+      "lab": "",
+      "outside": "",
+      "training": "",
+      "industry": "",
+      "pedagogical": "",
+      "research_practice": "",
+      "research": "",
+      "thesis": "",
+      "gak": "",
+      "diploma": "",
+      "hours": "45",
+      "semester": "1",
+      "language": "Қазақша / Русский",
+      "other": "",
+      "source_ref": "DEMO · синтетикалық үлгі / синтетический пример"
+    },
+    {
+      "course": "3",
+      "term": "6",
+      "subject": "Веб-технологиялар / Веб-технологии",
+      "students": "25",
+      "program": "DEMO — Оқу бағдарламасының үлгісі",
+      "credits": "3",
+      "auditory": "45",
+      "lecture": "15",
+      "practice": "30",
+      "lab": "",
+      "outside": "",
+      "training": "",
+      "industry": "",
+      "pedagogical": "",
+      "research_practice": "",
+      "research": "",
+      "thesis": "",
+      "gak": "",
+      "diploma": "",
+      "hours": "45",
+      "semester": "2",
+      "language": "Қазақша / Русский",
+      "other": "",
+      "source_ref": "DEMO · синтетикалық үлгі / синтетический пример"
+    },
+    {
+      "course": "3",
+      "term": "6",
+      "subject": "Бағдарламалық инженерия / Программная инженерия",
+      "students": "25",
+      "program": "DEMO — Оқу бағдарламасының үлгісі",
+      "credits": "3",
+      "auditory": "45",
+      "lecture": "15",
+      "practice": "30",
+      "lab": "",
+      "outside": "",
+      "training": "",
+      "industry": "",
+      "pedagogical": "",
+      "research_practice": "",
+      "research": "",
+      "thesis": "",
+      "gak": "",
+      "diploma": "",
+      "hours": "45",
+      "semester": "2",
+      "language": "Қазақша / Русский",
+      "other": "",
+      "source_ref": "DEMO · синтетикалық үлгі / синтетический пример"
+    },
+    {
+      "course": "3",
+      "term": "6",
+      "subject": "Зерттеу әдістері / Методы исследования",
+      "students": "25",
+      "program": "DEMO — Оқу бағдарламасының үлгісі",
+      "credits": "3",
+      "auditory": "45",
+      "lecture": "15",
+      "practice": "30",
+      "lab": "",
+      "outside": "",
+      "training": "",
+      "industry": "",
+      "pedagogical": "",
+      "research_practice": "",
+      "research": "",
+      "thesis": "",
+      "gak": "",
+      "diploma": "",
+      "hours": "45",
+      "semester": "2",
+      "language": "Қазақша / Русский",
+      "other": "",
+      "source_ref": "DEMO · синтетикалық үлгі / синтетический пример"
+    }
+  ],
+  "activities": [
+    {
+      "section": "2",
+      "work": "Учебно-методический комплекс дисциплины",
+      "first": "Жоспар / План",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Обновление силлабуса",
+      "first": "",
+      "second": "Жоспар / План",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Методическое пособие для практических занятий",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Задания для самостоятельной работы",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Материалы лабораторных работ",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Цифровой учебный курс",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Обновление банка контрольных вопросов",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Проверка учебных материалов",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Материалы занятий на иностранном языке",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Внутренняя академическая мобильность",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Внешняя академическая мобильность",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "2",
+      "work": "Открытое учебное занятие",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Подготовка заявки на исследовательский проект",
+      "first": "Жоспар / План",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Работа по международному проекту",
+      "first": "",
+      "second": "Жоспар / План",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Прикладное исследование",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Подготовка обзорной главы",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Подготовка монографии",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Подготовка статьи для международного журнала",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Подготовка статьи для научного издания",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Доклад на международной конференции",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Доклад на конференции в Казахстане",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Материалы по интеллектуальной собственности",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Консультации научных проектов студентов",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Заседание научного кружка",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "3",
+      "work": "Участие в научной выставке",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "4",
+      "work": "Методический семинар",
+      "first": "Жоспар / План",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "4",
+      "work": "Организация конкурса учебных проектов",
+      "first": "",
+      "second": "Жоспар / План",
+      "mark": ""
+    },
+    {
+      "section": "4",
+      "work": "Работа в учебно-методической комиссии",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Кураторский час",
+      "first": "Жоспар / План",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Консультация студенческого коллектива",
+      "first": "",
+      "second": "Жоспар / План",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Образовательное мероприятие",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Университетское мероприятие",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Профориентационная встреча",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Подготовка информационного материала",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "5",
+      "work": "Встреча со студенческим советом",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "6",
+      "work": "Курс повышения квалификации",
+      "first": "Жоспар / План",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "6",
+      "work": "Онлайн-стажировка",
+      "first": "",
+      "second": "Жоспар / План",
+      "mark": ""
+    },
+    {
+      "section": "6",
+      "work": "Тематический семинар",
+      "first": "",
+      "second": "",
+      "mark": ""
+    },
+    {
+      "section": "6",
+      "work": "Подготовка исследовательского отчёта",
+      "first": "",
+      "second": "",
+      "mark": ""
+    }
+  ],
+  "approval": "DEMO · Қарауға арналған үлгі / Пример для рассмотрения",
+  "conclusion": "DEMO · Синтетикалық деректер. Нақты тұлғаға қатысты емес. / Синтетические данные. Не относится к реальному человеку."
+}

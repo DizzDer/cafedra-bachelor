@@ -1,0 +1,70 @@
+{
+  "verified_on": "2026-11-22",
+  "notice_ru": "Ссылки открывают внешние официальные сайты. Справочник ссылок не означает подключение портала к государственным сервисам или наличие ЭЦП.",
+  "notice_kk": "Сілтемелер сыртқы ресми сайттарды ашады. Бұл анықтамалық порталдың мемлекеттік сервистерге немесе ЭЦҚ қызметіне қосылғанын білдірмейді.",
+  "resources": [
+    {
+      "id": "aiu",
+      "category": "university",
+      "title_ru": "Астана халықаралық университеті",
+      "title_kk": "Астана халықаралық университеті",
+      "description_ru": "Официальный сайт AIU: университет, академическая деятельность и контакты.",
+      "description_kk": "AIU ресми сайты: университет, академиялық қызмет және байланыс.",
+      "url": "https://aiu.kz/"
+    },
+    {
+      "id": "academic-documents",
+      "category": "university",
+      "title_ru": "Академическая информация AIU",
+      "title_kk": "AIU академиялық ақпараты",
+      "description_ru": "Академическая политика, кодекс чести и академические календари.",
+      "description_kk": "Академиялық саясат, ар-намыс кодексі және академиялық күнтізбелер.",
+      "url": "https://aiu.kz/students/documents?lang=kk"
+    },
+    {
+      "id": "bachelor-documents",
+      "category": "university",
+      "title_ru": "Бакалавриат AIU",
+      "title_kk": "AIU бакалавриаты",
+      "description_ru": "Академические документы и материалы по курсам бакалавриата.",
+      "description_kk": "Бакалавриат курстарына арналған академиялық құжаттар мен материалдар.",
+      "url": "https://aiu.kz/students/documents?lang=ru"
+    },
+    {
+      "id": "ncalayer-download",
+      "category": "signature",
+      "title_ru": "NCALayer — официальный сайт",
+      "title_kk": "NCALayer — ресми сайт",
+      "description_ru": "Официальные установочные файлы NCALayer и инструкции НУЦ РК.",
+      "description_kk": "ҚР ҰКО ұсынған NCALayer орнату файлдары мен нұсқаулықтары.",
+      "url": "https://ncl.pki.gov.kz/downloads/"
+    },
+    {
+      "id": "ncalayer-guide",
+      "category": "signature",
+      "title_ru": "Руководство NCALayer",
+      "title_kk": "NCALayer нұсқаулығы",
+      "description_ru": "Руководство пользователя от Национального удостоверяющего центра РК.",
+      "description_kk": "ҚР Ұлттық куәландырушы орталығының пайдаланушы нұсқаулығы.",
+      "url": "https://pki.gov.kz/docs/nl_ru/"
+    },
+    {
+      "id": "nca-developers",
+      "category": "signature",
+      "title_ru": "НУЦ РК — разработчикам",
+      "title_kk": "ҚР ҰКО — әзірлеушілерге",
+      "description_ru": "Официальные сведения о SDK, проверке подписи и сервисах НУЦ РК.",
+      "description_kk": "SDK, қолтаңбаны тексеру және ҚР ҰКО сервистері туралы ресми ақпарат.",
+      "url": "https://pki.gov.kz/developers-2/"
+    },
+    {
+      "id": "egov-mobile",
+      "category": "government",
+      "title_ru": "eGov Mobile — руководство",
+      "title_kk": "eGov Mobile — нұсқаулық",
+      "description_ru": "Официальная инструкция по приложению, цифровым документам и eGov QR.",
+      "description_kk": "Қосымша, цифрлық құжаттар және eGov QR туралы ресми нұсқаулық.",
+      "url": "https://egov.kz/cms/ru/articles/Android-IOS?mobile=no"
+    }
+  ]
+}
